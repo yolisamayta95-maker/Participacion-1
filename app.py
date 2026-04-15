@@ -41,21 +41,22 @@ conn.execute(
     ('2024-10-31',1,2)
 """
 )
-#conn.execute(
-#   """
-#  INSERT INTO cursos (descripcion, horas)
-# VALUES  ('Python de 0 a experto',40)
-# """
-#)
+
+conn.execute(
+   """
+  INSERT INTO cursos (descripcion, horas)
+ VALUES  ('Python de 0 a experto',40)
+ """
+)
 
 conn.execute(
   """
     INSERT INTO estudiantes (nombre, apellidos,fecha_nacimiento) 
    VALUES
-    ('Bruno','Diaz','1980-12-20')
+    ('Brianda','Diaz','1980-12-20')
     """
 )
-conn.commit()
+#conn.commit()
 
 print("\nCURSOS")
 cursor = conn.execute("SELECT * FROM cursos")
