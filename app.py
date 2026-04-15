@@ -57,7 +57,6 @@ conn.execute(
     """
 )
 #conn.commit()
-
 print("\nCURSOS")
 cursor = conn.execute("SELECT * FROM cursos")
 for row in cursor:
