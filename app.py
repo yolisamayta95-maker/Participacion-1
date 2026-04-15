@@ -12,7 +12,6 @@ conn.execute(
     )
     """
 )
-
 conn.execute(
     """
     CREATE TABLE IF NOT EXISTS estudiantes (
@@ -49,14 +48,14 @@ conn.execute(
 # """
 #)
 
-#conn.execute(
-#  """
-#    INSERT INTO estudiantes (nombre, apellidos,fecha_nacimiento) 
-#   VALUES
-#    ('Bruno','Diaz','1980-12-20')
-#    """
-#)
-#conn.commit()
+conn.execute(
+  """
+    INSERT INTO estudiantes (nombre, apellidos,fecha_nacimiento) 
+   VALUES
+    ('Bruno','Diaz','1980-12-20')
+    """
+)
+conn.commit()
 
 print("\nCURSOS")
 cursor = conn.execute("SELECT * FROM cursos")
